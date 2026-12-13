@@ -1,16 +1,4 @@
 
 [notice] A new release of pip is available: 26.3 -> 26.3.1
 [notice] To update, run: pip install --upgrade pip
-Traceback (most recent call last):
-  File "/home/runner/work/alpaca-bot/alpaca-bot/bot.py", line 16, in <module>
-    trading = TradingClient(KEY, SECRET, paper=True)
-              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/alpaca/trading/client.py", line 74, in __init__
-    super().__init__(
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/alpaca/common/rest.py", line 61, in __init__
-    self._api_key, self._secret_key, self._oauth_token = self._validate_credentials(
-                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/alpaca/common/rest.py", line 365, in _validate_credentials
-    raise ValueError(
-ValueError: A corresponding secret_key must be supplied with the api_key
-ERREUR code 1
+id=UUID('fcdaeea4-0bf5-4710-b738-ffbb5e7ca838') client_order_id='60147da7-b8b3-4875-9570-866571b4f914' created_at=datetime.datetime(2026, 12, 13, 5, 46, 41, 384826, tzinfo=TzInfo(0)) updated_at=datetime.datetime(2026, 12, 13, 5, 46, 41, 385357, tzinfo=TzInfo(0)) submitted_at=datetime.datetime(2026, 12, 13, 5, 46, 41, 384826, tzinfo=TzInfo(0)) filled_at=None expired_at=None expires_at=datetime.datetime(2027, 3, 11, 21, 0, tzinfo=TzInfo(0)) canceled_at=None failed_at=None replaced_at=None replaced_by=None replaces=None asset_id=UUID('276e2673-764b-4ab6-a611-caf665ca6340') symbol='BTC/USD' asset_class=<AssetClass.CRYPTO: 'crypto'> notional=None qty='0.001' filled_qty='0' filled_avg_price=None order_class=<OrderClass.SIMPLE: 'simple'> order_type=<OrderType.MARKET: 'market'> type=<OrderType.MARKET: 'market'> side=<OrderSide.BUY: 'buy'> time_in_force=<TimeInForce.GTC: 'gtc'> limit_price=None stop_price=None status=<OrderStatus.PENDING_NEW: 'pending_new'> extended_hours=False legs=None trail_percent=None trail_price=None hwm=None position_intent=<PositionIntent.BUY_TO_OPEN: 'buy_to_open'> ratio_qty=None group_id=None group_role=None
